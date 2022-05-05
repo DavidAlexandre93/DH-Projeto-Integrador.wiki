@@ -3,18 +3,18 @@
 #**MERCADO LIVRE - FRESCOS **
 
 ##Tecnologias utilizadas 
-Java 
-SpringBoot 
-Maven 
-Docker 
-MySQL 
-Junit 
-Jenkins 
-Pipeline 
-Sonarqube 
-Jacoco 
-Postman 
-Redis 
+- Java 
+- SpringBoot 
+- Maven 
+- Docker 
+- MySQL 
+- Junit 
+- Jenkins 
+- Pipeline 
+- Sonarqube 
+- Jacoco 
+- Postman 
+- Redis 
 
 ***
 
@@ -176,18 +176,18 @@ docker-compose --file docker-compose.dev.yml up
 ***
 
 ##Linguagens, dependencias e libs utilizadas: 
-Java 
-SpringBoot 
-Maven 
-Docker 
-MySQL 
-Junit 
-Jenkins 
-Pipeline 
-Sonarqube 
-Jacoco 
-Postman 
-Redis 
+- Java 
+- SpringBoot 
+- Maven 
+- Docker 
+- MySQL 
+- Junit 
+- Jenkins 
+- Pipeline 
+- Sonarqube 
+- Jacoco 
+- Postman 
+- Redis 
 
 ***
 
