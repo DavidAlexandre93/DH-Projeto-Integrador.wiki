@@ -141,7 +141,7 @@ mvn sonar:sonar -Dsonar.projectKey={KEY DO PROJETO CRIADO NO SONAR} - Dsonar.hos
 
 
 #Diagrama - DER:
-
+![DER](https://whimsical.com/4VfH3PMQLRV3u33RUJniwY)
 
 
 
