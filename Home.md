@@ -51,7 +51,7 @@ Construção de API para realizar a logística de produtos alimentícios em esta
 ***
 
 ##Layout ou Deploy da Aplicação
-##EndPoint REQ1 
+##EndPoint REQ1>  
 http://localhost:8080/ap i/v1/fresh-products 
 /inboundorder/
 
