@@ -31,7 +31,7 @@
 ***
 
 ##Como rodar a aplicação: 
-docker-compose --file docker-compose.dev.yml up
+- docker-compose --file docker-compose.dev.yml up
 
 ***
 
@@ -51,67 +51,65 @@ Construção de API para realizar a logística de produtos alimentícios em esta
 ***
 
 ##Layout ou Deploy da Aplicação
-##EndPoint 
-
-REQ1  
-http://localhost:8080/ap i/v1/fresh-products 
+##EndPoint REQ1:  
+- http://localhost:8080/ap i/v1/fresh-products 
 /inboundorder/
 
-http://localhost:8080/ap i/v1/fresh-products 
+- http://localhost:8080/ap i/v1/fresh-products 
 /inboundorder/
 
 ***
 
-##EndPoint REQ2 
-http://localhost:8080 /api/v1/fresh-products/
+##EndPoint REQ2: 
+- http://localhost:8080 /api/v1/fresh-products/
 
-http://localhost:8080 /api/v1/fresh-products /list?querytype= 
+- http://localhost:8080 /api/v1/fresh-products /list?querytype= 
 [categoría producto]
 
-http://localhost:8080 /api/v1/fresh-products /orders/
+- http://localhost:8080 /api/v1/fresh-products /orders/
 
-http://localhost:8080 /api/v1/fresh-products /orders/querytype= 
+- http://localhost:8080 /api/v1/fresh-products /orders/querytype= 
 [idOrder]
 
-http://localhost:8080 /api/v1/fresh-products /orders/query param= [idOrder]
+- http://localhost:8080 /api/v1/fresh-products /orders/query param= [idOrder]
 
 ***
 
-##EndPoint REQ3 
-http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto]
+##EndPoint REQ3: 
+- http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto]
 
-http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto] querytype=[L]
+- http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto] querytype=[L]
 
 ***
 
-##EndPoint REQ4 
-http://localhost:8080 /api/v1/fresh-products /warehouse 
+##EndPoint REQ4: 
+- http://localhost:8080 /api/v1/fresh-products /warehouse 
 /querytype=id product]
 
 ***
 
-##EndPoint REQ5 
-http://localhost:8080/api /v1/fresh-products/due date/queryparam= 
+##EndPoint REQ5: 
+- http://localhost:8080/api /v1/fresh-products/due date/queryparam= 
 [number of days] 
 queryparam=[section]
 
-http://localhost:8080/api /v1/fresh-products/due date/list?queryparam= [number of days] 
+- http://localhost:8080/api /v1/fresh-products/due date/list?queryparam= [number of days] 
 queryparam=[category] queryparam=[asc]
 
 ***
 
-##EndPoint REQ6
-http://localhost:8080/api/v1 /fresh-products/buyer/[id]
+##EndPoint REQ6:
+- http://localhost:8080/api/v1 /fresh-products/buyer/[id]
 
-http://localhost:8080/api/v1 /fresh-products/buyer? 
+- http://localhost:8080/api/v1 /fresh-products/buyer? 
 queryparam[id] 
 &queryparam=[status]
 
-http://localhost:8080/api/v1 /fresh-products/buyer? 
+- http://localhost:8080/api/v1 /fresh-products/buyer? 
 queryparam[id] 
 &queryparam[David]&query param[email]
 
-http://localhost:8080/api/v1 /fresh-products/buyer/[id]
+- http://localhost:8080/api/v1 /fresh-products/buyer/[id]
 
 ***
 
@@ -132,15 +130,16 @@ http://localhost:8080/api/v1 /fresh-products/buyer/[id]
 
 #**Como rodar a aplicação:**
 
-##No terminal, clone o projeto; git clone https ou ssh do projeto: git clone https://github.com/maik-henrique/DH-Projeto-Integrador.git 
+##No terminal, clone o projeto; git clone https ou ssh do projeto: 
+- git clone https://github.com/maik-henrique/DH-Projeto-Integrador.git 
 #Acesse a pasta do projeto via terminal, para iniciar o projeto: 
-mvn clean install 
+- mvn clean install 
 
 ##Em seguida execute o servidor Tomcat 
-mvn spring-boot:run  
+- mvn spring-boot:run  
 
 ##Inicie os conteiners referente a aplicacao com: 
-docker-compose docker-compose --file docker-compose.dev.yml up 
+- docker-compose docker-compose --file docker-compose.dev.yml up 
 
 Inicialize a aplicacao springboot na IDE e acessse os endpoints  utilizando Postman
 
@@ -148,10 +147,10 @@ Inicialize a aplicacao springboot na IDE e acessse os endpoints  utilizando Post
 
 ##Como rodar os testes:
 ##Para iniciar os testes em linha de comando utilizar: 
-mvn tests 
+- mvn tests 
 
 ##Para iniciar os testes no SonarQube: 
-mvn sonar:sonar -Dsonar.projectKey={KEY DO PROJETO CRIADO NO SONAR} - Dsonar.host.url=http://127.0.0.1:9000 -Dsonar.login={CHAVE DE  AUTENTICACAO DO SONAR} 
+- mvn sonar:sonar -Dsonar.projectKey={KEY DO PROJETO CRIADO NO SONAR} - Dsonar.host.url=http://127.0.0.1:9000 -Dsonar.login={CHAVE DE  AUTENTICACAO DO SONAR} 
 
 ***
 
@@ -170,7 +169,7 @@ mvn sonar:sonar -Dsonar.projectKey={KEY DO PROJETO CRIADO NO SONAR} - Dsonar.hos
 
 ##niciando/Configurando banco de dados
 ##Para iniciar o servico de banco de dados no docker: 
-docker-compose --file docker-compose.dev.yml up
+- docker-compose --file docker-compose.dev.yml up
 
 
 ***
