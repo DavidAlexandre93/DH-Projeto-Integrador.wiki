@@ -51,12 +51,16 @@ Construção de API para realizar a logística de produtos alimentícios em esta
 ***
 
 ##Layout ou Deploy da Aplicação
-##EndPoint REQ1>  
+##EndPoint 
+
+REQ1  
 http://localhost:8080/ap i/v1/fresh-products 
 /inboundorder/
 
 http://localhost:8080/ap i/v1/fresh-products 
 /inboundorder/
+
+***
 
 ##EndPoint REQ2 
 http://localhost:8080 /api/v1/fresh-products/
@@ -71,14 +75,20 @@ http://localhost:8080 /api/v1/fresh-products /orders/querytype=
 
 http://localhost:8080 /api/v1/fresh-products /orders/query param= [idOrder]
 
+***
+
 ##EndPoint REQ3 
 http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto]
 
 http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto] querytype=[L]
 
+***
+
 ##EndPoint REQ4 
 http://localhost:8080 /api/v1/fresh-products /warehouse 
 /querytype=id product]
+
+***
 
 ##EndPoint REQ5 
 http://localhost:8080/api /v1/fresh-products/due date/queryparam= 
@@ -87,6 +97,8 @@ queryparam=[section]
 
 http://localhost:8080/api /v1/fresh-products/due date/list?queryparam= [number of days] 
 queryparam=[category] queryparam=[asc]
+
+***
 
 ##EndPoint REQ6
 http://localhost:8080/api/v1 /fresh-products/buyer/[id]
