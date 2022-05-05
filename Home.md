@@ -51,65 +51,53 @@ Construção de API para realizar a logística de produtos alimentícios em esta
 ***
 
 ##Layout ou Deploy da Aplicação
-##EndPoint REQ1:  
-- http://localhost:8080/ap i/v1/fresh-products 
-/inboundorder/
 
-- http://localhost:8080/ap i/v1/fresh-products 
-/inboundorder/
+- [EndPoint Requisito 1](http://localhost:8080/ap i/v1/fresh-products  /inboundorder/)
+
+- [EndPoint Requisito 1](http://localhost:8080/ap i/v1/fresh-products  /inboundorder/)
 
 ***
 
 ##EndPoint REQ2: 
-- http://localhost:8080 /api/v1/fresh-products/
+- [EndPoint Requisito 2](http://localhost:8080 /api/v1/fresh-products/)
 
-- http://localhost:8080 /api/v1/fresh-products /list?querytype= 
-[categoría producto]
+- [EndPoint Requisito 2](http://localhost:8080 /api/v1/fresh-products /list?querytype=  [categoría producto])
 
-- http://localhost:8080 /api/v1/fresh-products /orders/
+- [EndPoint Requisito 2](http://localhost:8080 /api/v1/fresh-products /orders/)
 
-- http://localhost:8080 /api/v1/fresh-products /orders/querytype= 
-[idOrder]
+- [EndPoint Requisito 2](http://localhost:8080 /api/v1/fresh-products /orders/querytype=  [idOrder])
 
-- http://localhost:8080 /api/v1/fresh-products /orders/query param= [idOrder]
+- [EndPoint Requisito 2](http://localhost:8080 /api/v1/fresh-products /orders/query param= [idOrder])
 
 ***
 
 ##EndPoint REQ3: 
-- http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto]
+- [EndPoint Requisito 3](http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto])
 
-- http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto] querytype=[L]
+- [EndPoint Requisito 3](http://localhost:8080/api /v1/fresh-products/list? querytype=[idProducto] querytype=[L])
 
 ***
 
 ##EndPoint REQ4: 
-- http://localhost:8080 /api/v1/fresh-products /warehouse 
-/querytype=id product]
+- [EndPoint Requisito 4](http://localhost:8080 /api/v1/fresh-products /warehouse  /querytype=id product])
 
 ***
 
 ##EndPoint REQ5: 
-- http://localhost:8080/api /v1/fresh-products/due date/queryparam= 
-[number of days] 
-queryparam=[section]
+- [EndPoint Requisito 5](http://localhost:8080/api /v1/fresh-products/due date/queryparam=  [number of days]  queryparam=[section])
 
-- http://localhost:8080/api /v1/fresh-products/due date/list?queryparam= [number of days] 
-queryparam=[category] queryparam=[asc]
+- [EndPoint Requisito 5](http://localhost:8080/api /v1/fresh-products/due date/list?queryparam= [number of days]  queryparam=[category] queryparam=[asc])
 
 ***
 
 ##EndPoint REQ6:
-- http://localhost:8080/api/v1 /fresh-products/buyer/[id]
+- [EndPoint Requisito 6](http://localhost:8080/api/v1 /fresh-products/buyer/[id])
 
-- http://localhost:8080/api/v1 /fresh-products/buyer? 
-queryparam[id] 
-&queryparam=[status]
+- [EndPoint Requisito 6](http://localhost:8080/api/v1 /fresh-products/buyer?  queryparam[id]  &queryparam=[status])
 
-- http://localhost:8080/api/v1 /fresh-products/buyer? 
-queryparam[id] 
-&queryparam[David]&query param[email]
+- [EndPoint Requisito 6](http://localhost:8080/api/v1 /fresh-products/buyer?  queryparam[id]  &queryparam[David]&query param[email])
 
-- http://localhost:8080/api/v1 /fresh-products/buyer/[id]
+- [EndPoint Requisito 6](http://localhost:8080/api/v1 /fresh-products/buyer/[id])
 
 ***
 
@@ -154,7 +142,7 @@ Inicialize a aplicacao springboot na IDE e acessse os endpoints  utilizando Post
 
 ***
 
-#**Diagrama - DER:**
+#**Diagrama - # DER:**
 [Diagrama Entidade e Relacionamento](https://whimsical.com/4VfH3PMQLRV3u33RUJniwY)
 
 ***
